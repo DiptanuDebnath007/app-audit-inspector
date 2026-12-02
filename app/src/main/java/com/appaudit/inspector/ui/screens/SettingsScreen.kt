@@ -1,4 +1,4 @@
-    q1₹package com.appaudit.inspector.ui.screens
+package com.appaudit.inspector.ui.screens
 
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
