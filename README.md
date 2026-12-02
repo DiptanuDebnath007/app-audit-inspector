@@ -46,3 +46,4 @@ Because this Mac workspace does not currently have Java JDK or the Android SDK i
 2. Pick the target app on the **Inspect** tab and tap **Audit**.
 3. Let AppAudit crawl automatically (with **Safe Mode** enabled by default to skip Delete/Logout/Pay buttons), or tap **Pause** to log in manually, navigate to any screen, and tap **Scan** on the floating pill.
 4. Tap **Stop** (or wait for the crawl limit) to review the **Report** with annotated screenshots, plain-English **User Impact**, **Detailed Explanation**, **How to Fix / Improve**, and **Share HTML** / **Save PDF** export.
+# app-audit-inspector
