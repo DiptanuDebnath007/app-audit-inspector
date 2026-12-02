@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="app_name">AppAudit Inspector</string>
-    <string name="accessibility_service_label">AppAudit QA &amp; UX Inspector</string>
-    <string name="accessibility_service_description">Allows AppAudit Inspector to traverse screens of an app you choose, detect UI/functional/UX issues, and capture annotated screenshots for QA reports.</string>
-</resources>
